@@ -1,8 +1,8 @@
 const DOWNLOAD_URLS = {
-  setup: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.2.2/noface.exe-Setup-1.2.2-x64.exe",
-  portable: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.2.2/noface.exe-Portable-1.2.2-x64.exe",
-  arm64: "assets/NOFACE.EXE-1.3.0-beta.1-macOS-arm64.dmg",
-  x64: "assets/NOFACE.EXE-1.3.0-beta.1-macOS-x64.dmg",
+  setup: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.2.2/noface.exe-Setup-1.2.2-x64-e5a7b5cd.exe",
+  portable: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.2.2/noface.exe-Portable-1.2.2-x64-9f6c2547.exe",
+  arm64: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.3.0-beta.1/NOFACE.EXE-1.3.0-beta.1-macOS-arm64.dmg",
+  x64: "https://github.com/Trapo6x7/nofaceexe/releases/download/v1.3.0-beta.1/NOFACE.EXE-1.3.0-beta.1-macOS-x64.dmg",
 };
 
 const TRANSLATIONS = {
