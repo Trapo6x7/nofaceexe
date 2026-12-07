@@ -13,8 +13,8 @@ const TRANSLATIONS = {
     switchLabel: "Passer le site en anglais",
     install: "Télécharger · installation",
     portable: "Télécharger · portable",
-    arm64: "Télécharger · Apple Silicon · bêta",
-    x64: "Télécharger · Intel · bêta",
+    arm64: "Télécharger · Apple Silicon",
+    x64: "Télécharger · Intel",
     platformLabel: "Système d’exploitation",
     desktopDownloadNotice:
       "noface.exe est disponible sur Windows et macOS. \n Ouvrez cette page depuis un ordinateur pour le télécharger.",
@@ -57,8 +57,8 @@ const TRANSLATIONS = {
     switchLabel: "Switch the site to French",
     install: "Download · installer",
     portable: "Download · portable",
-    arm64: "Download · Apple Silicon · beta",
-    x64: "Download · Intel · beta",
+    arm64: "Download · Apple Silicon",
+    x64: "Download · Intel",
     platformLabel: "Operating system",
     desktopDownloadNotice:
       "noface.exe is available for Windows and macOS. \n Open this page on a computer to download it.",
